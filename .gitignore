@@ -155,3 +155,33 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Python & Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+.installed.cfg
+*.egg
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Seguridad adicional (Llaves y Certificados)
+*.pem
+*.key
+*.crt
+secrets.json
+
+# Editor (VS Code) y Sistema Operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
