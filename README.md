@@ -11,8 +11,8 @@ Repositorio con los laboratorios, ejercicios prácticos y proyectos desarrollado
 ## 📚 Progreso de los 15 Cursos
 
 ### Fase 1: Fundamentos Web, Nube y Control de Versiones
-- [ ] **01. Introduction to Cloud Computing** *(Conceptos de nube, IaaS, PaaS, SaaS y arquitectura)*
-- [ ] **02. Introduction to HTML, CSS, & JavaScript** *(Maquetación web, estilos y lógica básica)*
+- [x] **01. Introduction to Cloud Computing** *(Conceptos de nube, IaaS, PaaS, SaaS y arquitectura)*
+- [x] **02. Introduction to HTML, CSS, & JavaScript** *(Maquetación web, estilos y lógica básica)*
 - [ ] **03. Getting Started with Git and GitHub** *(Control de versiones, ramas, pull requests)*
 
 ### Fase 2: Desarrollo Frontend y Backend con JavaScript
