@@ -13,7 +13,7 @@ Repositorio con los laboratorios, ejercicios prácticos y proyectos desarrollado
 ### Fase 1: Fundamentos Web, Nube y Control de Versiones
 - [x] **01. Introduction to Cloud Computing** *(Conceptos de nube, IaaS, PaaS, SaaS y arquitectura)*
 - [x] **02. Introduction to HTML, CSS, & JavaScript** *(Maquetación web, estilos y lógica básica)*
-- [ ] **03. Getting Started with Git and GitHub** *(Control de versiones, ramas, pull requests)*
+- [x] **03. Getting Started with Git and GitHub** *(Control de versiones, ramas, pull requests)*
 
 ### Fase 2: Desarrollo Frontend y Backend con JavaScript
 - [ ] **04. Developing Front-End Apps with React** *(Componentes, estado, hooks y consumo de APIs)*
